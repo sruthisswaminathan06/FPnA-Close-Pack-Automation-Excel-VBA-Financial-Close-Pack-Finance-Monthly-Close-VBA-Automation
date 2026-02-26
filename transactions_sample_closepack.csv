@@ -1,0 +1,513 @@
+Date,Description,Vendor,Amount,Department,Currency
+10/1/2025,Printer ink #2279,Amazon,68.12,G&A,USD
+10/1/2025,Lead generation #1160,Google Ads,987.61,Marketing,USD
+10/2/2025,Outbound shipping #6188,FedEx,164.68,Ops,USD
+10/2/2025,Phone bill #7757,National Grid,289.92,G&A,USD
+10/2/2025,Software license renewal #2406,Netflix,586.35,G&A,USD
+10/3/2025,Office supplies purchase #5029,Staples,140.22,G&A,USD
+10/3/2025,Business travel #9577,Lyft,433.75,Sales,USD
+10/3/2025,User seats #7092,Microsoft,588.63,G&A,USD
+10/3/2025,Facility maintenance #0505,Home Depot,634.91,Ops,USD
+10/3/2025,Cloud services #5649,Microsoft,422.71,G&A,USD
+10/4/2025,Ride to client meeting #0265,Delta Airlines,333.42,Sales,USD
+10/5/2025,Snacks #1466,Starbucks,109.23,G&A,USD
+10/5/2025,Cloud services #1473,Microsoft,486.36,G&A,USD
+10/5/2025,Printer ink #4972,Walmart,30.27,Ops,USD
+10/5/2025,Ad spend #2861,Meta Ads,1619.94,Marketing,USD
+10/5/2025,Delivery charges #0225,FedEx,23.69,Ops,USD
+10/5/2025,Desk accessories #2010,Amazon,26.82,G&A,USD
+10/5/2025,Facility maintenance #1263,Home Depot,173.28,Ops,USD
+10/6/2025,Electric bill #8186,National Grid,205.18,G&A,USD
+10/6/2025,Client visit travel #6920,Uber,405.87,Sales,USD
+10/6/2025,Desk accessories #5212,Walmart,23.35,Ops,USD
+10/6/2025,Office supplies purchase #3034,Staples,96.83,G&A,USD
+10/6/2025,Printer ink #4949,Walmart,85.9,Ops,USD
+10/7/2025,Campaign spend #3540,Google Ads,198.47,Marketing,USD
+10/7/2025,Ride to client meeting #6435,Lyft,213.21,Sales,USD
+10/7/2025,Outbound shipping #5618,FedEx,138.86,Ops,USD
+10/7/2025,Workspace lease #1346,Regus,1104.07,G&A,USD
+10/7/2025,Office supplies purchase #7215,Walmart,12.93,Ops,USD
+10/7/2025,Airport transfer #3362,Delta Airlines,58.84,Sales,USD
+10/7/2025,Ride to client meeting #5581,Lyft,89.18,Sales,USD
+10/7/2025,Coffee #2668,DoorDash,19.61,G&A,USD
+10/8/2025,Coworking membership #4532,WeWork,2980.06,G&A,USD
+10/8/2025,Ride to client meeting #4382,Lyft,101.86,Sales,USD
+10/8/2025,Brand campaign #2495,Meta Ads,1777.05,Marketing,USD
+10/9/2025,Workspace lease #5621,Regus,1036.61,G&A,USD
+10/9/2025,Equipment repair #3532,Home Depot,573.34,Ops,USD
+10/9/2025,Printer ink #5064,Amazon,73.58,G&A,USD
+10/9/2025,Business travel #9575,Delta Airlines,85.31,Sales,USD
+10/10/2025,Packaging and shipping #3458,FedEx,172.08,Ops,USD
+10/10/2025,Electric bill #9189,National Grid,219.2,G&A,USD
+10/10/2025,Rent payment #5061,Regus,2795.36,G&A,USD
+10/10/2025,Phone bill #4356,National Grid,32.57,G&A,USD
+10/10/2025,Brand campaign #1987,Meta Ads,957.88,Marketing,USD
+10/10/2025,Refund - Ride to client meeting #5513,Delta Airlines,-188.18,Sales,USD
+10/11/2025,Ride to client meeting #7895,Lyft,141.68,Sales,USD
+10/11/2025,Coffee #4848,Starbucks,114.23,G&A,USD
+10/11/2025,Rent payment #3098,Regus,2424.51,G&A,USD
+10/11/2025,Refund - Outbound shipping #0656,UPS,-94.33,Ops,USD
+10/11/2025,Business travel #9176,Lyft,229.8,Sales,USD
+10/11/2025,Equipment repair #5139,Home Depot,186.21,Ops,USD
+10/11/2025,Utilities payment #7220,AT&T,122.59,G&A,USD
+10/12/2025,Office rent #4731,WeWork,1399.04,G&A,USD
+10/12/2025,Client dinner #7054,Starbucks,85.85,G&A,USD
+10/12/2025,Equipment repair #4144,Home Depot,345.06,Ops,USD
+10/12/2025,Outbound shipping #9814,FedEx,109.9,Ops,USD
+10/13/2025,Team lunch #7238,DoorDash,112.26,G&A,USD
+10/13/2025,Campaign spend #8801,Meta Ads,1755.19,Marketing,USD
+10/13/2025,Workspace lease #0444,WeWork,2548.87,G&A,USD
+10/13/2025,Campaign spend #8883,Google Ads,186.04,Marketing,USD
+10/14/2025,Cloud services #6469,Microsoft,303.63,G&A,USD
+10/14/2025,Monthly subscription #3817,Netflix,75.53,G&A,USD
+10/14/2025,Electric bill #1145,National Grid,294.4,G&A,USD
+10/15/2025,Office repair #9883,Home Depot,294.97,Ops,USD
+10/15/2025,Desk accessories #8406,Amazon,179.97,G&A,USD
+10/15/2025,User seats #8406,Microsoft,621.35,G&A,USD
+10/15/2025,Business travel #7588,Marriott,290.05,Sales,USD
+10/15/2025,Packaging and shipping #2107,FedEx,39.55,Ops,USD
+10/16/2025,Printer ink #9724,Staples,25.14,G&A,USD
+10/16/2025,Airport transfer #9491,Lyft,342.72,Sales,USD
+10/16/2025,Packaging and shipping #1557,FedEx,24.16,Ops,USD
+10/17/2025,Business travel #6606,Delta Airlines,403.04,Sales,USD
+10/17/2025,Office repair #9373,Home Depot,596.79,Ops,USD
+10/17/2025,Delivery charges #0399,UPS,61.61,Ops,USD
+10/17/2025,Business travel #3845,Uber,318.08,Sales,USD
+10/17/2025,Refund - Maintenance #5718,Home Depot,-113.97,Ops,USD
+10/18/2025,Ad spend #9398,Google Ads,1746.28,Marketing,USD
+10/18/2025,Desk accessories #7551,Staples,30.55,G&A,USD
+10/18/2025,Software license renewal #7511,Microsoft,664.64,G&A,USD
+10/18/2025,Office rent #9799,Regus,1715.16,G&A,USD
+10/18/2025,Packaging and shipping #1720,FedEx,106.05,Ops,USD
+10/19/2025,Rent payment #2252,WeWork,2936.81,G&A,USD
+10/19/2025,Delivery charges #8257,UPS,173.74,Ops,USD
+10/20/2025,Workspace lease #0817,WeWork,2065.92,G&A,USD
+10/20/2025,Cloud services #2971,Netflix,48.03,G&A,USD
+10/20/2025,Outbound shipping #1662,UPS,151.67,Ops,USD
+10/20/2025,Courier service #0423,FedEx,81.79,Ops,USD
+10/20/2025,Utilities payment #1207,National Grid,254.79,G&A,USD
+10/20/2025,User seats #4937,Netflix,696.32,G&A,USD
+10/20/2025,Brand campaign #6536,Meta Ads,77.05,Marketing,USD
+10/21/2025,Coffee #1628,DoorDash,82.34,G&A,USD
+10/21/2025,Client dinner #5586,Starbucks,101.14,G&A,USD
+10/21/2025,Refund - Campaign spend #8722,Google Ads,-1042.54,Marketing,USD
+10/21/2025,Client dinner #0429,DoorDash,58.33,G&A,USD
+10/21/2025,Monthly subscription #0452,Netflix,39.83,G&A,USD
+10/21/2025,Stationery #8803,Amazon,19.91,G&A,USD
+10/22/2025,Courier service #6768,UPS,116.56,Ops,USD
+10/22/2025,Delivery charges #1340,UPS,172.24,Ops,USD
+10/22/2025,Printer ink #3512,Walmart,112.83,Ops,USD
+10/22/2025,Electric bill #1518,National Grid,230.03,G&A,USD
+10/22/2025,Cloud services #6096,Netflix,687.26,G&A,USD
+10/22/2025,Office supplies purchase #3927,Walmart,14.99,Ops,USD
+10/22/2025,Software license renewal #1636,Netflix,658.05,G&A,USD
+10/23/2025,Brand campaign #2783,Google Ads,1700.09,Marketing,USD
+10/23/2025,Ride to client meeting #2504,Marriott,163.25,Sales,USD
+10/24/2025,Software license renewal #6406,Netflix,358.4,G&A,USD
+10/24/2025,User seats #3310,Microsoft,309.1,G&A,USD
+10/24/2025,Refund - Rent payment #7796,WeWork,-1485.84,G&A,USD
+10/25/2025,Client dinner #9980,DoorDash,37.76,G&A,USD
+10/25/2025,Stationery #7454,Staples,10.23,G&A,USD
+10/25/2025,Phone bill #1828,AT&T,46.73,G&A,USD
+10/25/2025,Courier service #2479,FedEx,28.57,Ops,USD
+10/26/2025,Client visit travel #6789,Marriott,96.83,Sales,USD
+10/27/2025,Lead generation #2021,Meta Ads,1131.88,Marketing,USD
+10/27/2025,Refund - Business travel #7174,Lyft,-227.28,Sales,USD
+10/27/2025,Airport transfer #8537,Marriott,269.81,Sales,USD
+10/27/2025,Business travel #5572,Uber,137.61,Sales,USD
+10/28/2025,Campaign spend #9572,Meta Ads,86.02,Marketing,USD
+10/28/2025,Ride to client meeting #4126,Delta Airlines,22.93,Sales,USD
+10/28/2025,Phone bill #9300,AT&T,87.73,G&A,USD
+10/29/2025,Phone bill #0138,National Grid,377.61,G&A,USD
+10/29/2025,Airport transfer #6313,Uber,269.18,Sales,USD
+10/29/2025,Packaging and shipping #6837,FedEx,160.69,Ops,USD
+10/29/2025,Cloud services #6667,Netflix,113.49,G&A,USD
+10/29/2025,Workspace lease #0055,Regus,1513.5,G&A,USD
+10/30/2025,Stationery #8735,Amazon,66.61,G&A,USD
+10/30/2025,Workspace lease #4220,WeWork,2707.53,G&A,USD
+10/30/2025,Utilities payment #5384,National Grid,361.97,G&A,USD
+10/30/2025,Ride to client meeting #7080,Marriott,194.49,Sales,USD
+10/30/2025,Courier service #3124,FedEx,20.82,Ops,USD
+10/30/2025,Ride to client meeting #0035,Uber,174.37,Sales,USD
+10/31/2025,Office rent #3369,WeWork,2499.17,G&A,USD
+10/31/2025,User seats #5766,Netflix,343.56,G&A,USD
+10/31/2025,Coworking membership #2143,WeWork,930.23,G&A,USD
+10/31/2025,Internet bill #2105,AT&T,202.27,G&A,USD
+10/31/2025,Cloud services #2164,Microsoft,773.19,G&A,USD
+11/1/2025,Monthly subscription #5667,Netflix,655.29,G&A,USD
+11/1/2025,Printer ink #1328,Amazon,143.31,G&A,USD
+11/1/2025,Refund - Business travel #2768,Marriott,-171.78,Sales,USD
+11/2/2025,Brand campaign #0628,Google Ads,1211.13,Marketing,USD
+11/2/2025,Coworking membership #7477,WeWork,2015.84,G&A,USD
+11/2/2025,Printer ink #1676,Amazon,42.49,G&A,USD
+11/2/2025,Workspace lease #9992,Regus,1578.73,G&A,USD
+11/3/2025,Office rent #7726,WeWork,2683.37,G&A,USD
+11/3/2025,Campaign spend #6601,Google Ads,1466.38,Marketing,USD
+11/4/2025,Business travel #1387,Lyft,17.2,Sales,USD
+11/4/2025,Client visit travel #5296,Uber,365.97,Sales,USD
+11/4/2025,Delivery charges #3273,FedEx,89.22,Ops,USD
+11/4/2025,Airport transfer #2236,Marriott,68.09,Sales,USD
+11/5/2025,Coffee #2806,DoorDash,70.95,G&A,USD
+11/5/2025,Workspace lease #4723,Regus,2584.61,G&A,USD
+11/6/2025,Office rent #7856,Regus,2587.71,G&A,USD
+11/6/2025,Ride to client meeting #0145,Marriott,162.48,Sales,USD
+11/6/2025,Business travel #1876,Delta Airlines,57.49,Sales,USD
+11/6/2025,Airport transfer #6107,Lyft,379.67,Sales,USD
+11/7/2025,Monthly subscription #9849,Netflix,239,G&A,USD
+11/7/2025,Office supplies purchase #0213,Staples,20.64,G&A,USD
+11/7/2025,Delivery charges #1338,UPS,16.89,Ops,USD
+11/7/2025,Refund - Courier service #0227,UPS,-50.22,Ops,USD
+11/7/2025,Delivery charges #1038,UPS,10.85,Ops,USD
+11/7/2025,Cloud services #4147,Netflix,137.33,G&A,USD
+11/8/2025,Monthly subscription #4743,Netflix,471.06,G&A,USD
+11/8/2025,User seats #4614,Netflix,404.16,G&A,USD
+11/8/2025,Workspace lease #8140,WeWork,2627.46,G&A,USD
+11/8/2025,Client dinner #6432,DoorDash,115.77,G&A,USD
+11/9/2025,Business travel #4714,Delta Airlines,315.97,Sales,USD
+11/9/2025,Office supplies purchase #7031,Amazon,77.59,G&A,USD
+11/9/2025,Team lunch #5631,Starbucks,80.9,G&A,USD
+11/9/2025,Outbound shipping #6780,UPS,146.2,Ops,USD
+11/9/2025,Ad spend #6353,Google Ads,1602.62,Marketing,USD
+11/9/2025,Business travel #2460,Uber,19.94,Sales,USD
+11/10/2025,Stationery #9903,Amazon,22.95,G&A,USD
+11/10/2025,Desk accessories #6217,Amazon,144.67,G&A,USD
+11/10/2025,Phone bill #8393,National Grid,102.24,G&A,USD
+11/11/2025,Workspace lease #3831,WeWork,1420.24,G&A,USD
+11/11/2025,Software license renewal #9259,Microsoft,468.87,G&A,USD
+11/11/2025,Airport transfer #6594,Lyft,163.36,Sales,USD
+11/11/2025,Desk accessories #2902,Staples,181.85,G&A,USD
+11/11/2025,Electric bill #0432,National Grid,374.38,G&A,USD
+11/12/2025,Client visit travel #3114,Delta Airlines,343.66,Sales,USD
+11/13/2025,Workspace lease #9471,Regus,995.44,G&A,USD
+11/13/2025,Delivery charges #0812,UPS,63.93,Ops,USD
+11/13/2025,Lead generation #7378,Meta Ads,1287,Marketing,USD
+11/14/2025,Coworking membership #1876,WeWork,2466.69,G&A,USD
+11/14/2025,Refund - Campaign spend #9672,Google Ads,-1329.04,Marketing,USD
+11/14/2025,Snacks #9531,DoorDash,38.72,G&A,USD
+11/14/2025,Desk accessories #3739,Amazon,45.11,G&A,USD
+11/15/2025,Office supplies purchase #8187,Walmart,105.77,Ops,USD
+11/15/2025,Business travel #1514,Lyft,174.99,Sales,USD
+11/15/2025,Internet bill #5578,AT&T,274.27,G&A,USD
+11/15/2025,Printer ink #3028,Amazon,88.68,G&A,USD
+11/15/2025,Campaign spend #5340,Google Ads,1689.28,Marketing,USD
+11/16/2025,Workspace lease #3243,Regus,2841.86,G&A,USD
+11/16/2025,Delivery charges #2950,UPS,151.18,Ops,USD
+11/16/2025,Workspace lease #4996,Regus,1085.83,G&A,USD
+11/16/2025,Airport transfer #3428,Delta Airlines,282.89,Sales,USD
+11/16/2025,Client visit travel #5710,Delta Airlines,324.8,Sales,USD
+11/17/2025,Campaign spend #3143,Google Ads,799.32,Marketing,USD
+11/17/2025,Lead generation #2284,Google Ads,179.14,Marketing,USD
+11/17/2025,Delivery charges #6794,FedEx,51.31,Ops,USD
+11/17/2025,Monthly subscription #9426,Microsoft,640.25,G&A,USD
+11/18/2025,Monthly subscription #8828,Microsoft,624.6,G&A,USD
+11/18/2025,Ride to client meeting #2633,Delta Airlines,391.79,Sales,USD
+11/18/2025,Ride to client meeting #8250,Marriott,402.26,Sales,USD
+11/18/2025,Airport transfer #4337,Uber,54.28,Sales,USD
+11/19/2025,Phone bill #2269,AT&T,163.27,G&A,USD
+11/19/2025,Rent payment #9761,WeWork,2032.62,G&A,USD
+11/19/2025,Desk accessories #0227,Walmart,90.68,Ops,USD
+11/19/2025,Office repair #8104,Home Depot,601.17,Ops,USD
+11/20/2025,Brand campaign #9158,Google Ads,252.77,Marketing,USD
+11/21/2025,Brand campaign #3075,Google Ads,125.53,Marketing,USD
+11/21/2025,Ride to client meeting #4577,Lyft,251.05,Sales,USD
+11/22/2025,Refund - Printer ink #6846,Amazon,-136.27,G&A,USD
+11/22/2025,User seats #8403,Netflix,512.83,G&A,USD
+11/22/2025,Ad spend #6772,Meta Ads,192.36,Marketing,USD
+11/23/2025,Office rent #1559,Regus,2072.65,G&A,USD
+11/23/2025,Utilities payment #2714,AT&T,148.69,G&A,USD
+11/23/2025,Refund - Stationery #1647,Walmart,-95.35,Ops,USD
+11/23/2025,Airport transfer #8199,Lyft,240.47,Sales,USD
+11/23/2025,Phone bill #9385,AT&T,317.27,G&A,USD
+11/23/2025,Workspace lease #8171,Regus,1482.5,G&A,USD
+11/23/2025,Client visit travel #9935,Lyft,133.93,Sales,USD
+11/24/2025,Electric bill #3296,AT&T,311.8,G&A,USD
+11/24/2025,Snacks #7056,Starbucks,105.91,G&A,USD
+11/24/2025,Printer ink #1480,Walmart,115.56,Ops,USD
+11/24/2025,Cloud services #0351,Netflix,85.63,G&A,USD
+11/24/2025,Lead generation #8842,Google Ads,1570.05,Marketing,USD
+11/24/2025,Courier service #1212,UPS,13.41,Ops,USD
+11/25/2025,Airport transfer #7634,Uber,156.52,Sales,USD
+11/25/2025,Campaign spend #9771,Google Ads,448.89,Marketing,USD
+11/25/2025,Ride to client meeting #0985,Delta Airlines,309.74,Sales,USD
+11/25/2025,Ride to client meeting #6853,Delta Airlines,253.7,Sales,USD
+11/25/2025,Courier service #4234,FedEx,123.61,Ops,USD
+11/25/2025,Courier service #5885,UPS,175.36,Ops,USD
+11/26/2025,Equipment repair #3889,Home Depot,407.33,Ops,USD
+11/26/2025,Refund - Phone bill #4949,National Grid,-159.52,G&A,USD
+11/26/2025,Packaging and shipping #8406,FedEx,35.73,Ops,USD
+11/27/2025,Workspace lease #3466,Regus,1895.77,G&A,USD
+11/27/2025,Monthly subscription #2808,Netflix,40.68,G&A,USD
+11/27/2025,Facility maintenance #9254,Home Depot,351.71,Ops,USD
+11/27/2025,Utilities payment #2267,National Grid,82.14,G&A,USD
+11/27/2025,Utilities payment #8936,AT&T,168.97,G&A,USD
+11/28/2025,Stationery #7530,Amazon,110.7,G&A,USD
+11/28/2025,Ride to client meeting #1455,Lyft,137.21,Sales,USD
+11/28/2025,Ride to client meeting #6066,Delta Airlines,137.69,Sales,USD
+11/28/2025,Workspace lease #1393,WeWork,2064.14,G&A,USD
+11/28/2025,Workspace lease #9337,Regus,2687.39,G&A,USD
+11/28/2025,Desk accessories #2387,Staples,155.1,G&A,USD
+11/28/2025,Lead generation #5471,Meta Ads,473.6,Marketing,USD
+11/29/2025,Client dinner #8560,DoorDash,47.29,G&A,USD
+11/29/2025,Brand campaign #6387,Meta Ads,476.98,Marketing,USD
+11/29/2025,Desk accessories #7754,Walmart,198.59,Ops,USD
+11/29/2025,Ad spend #3997,Google Ads,1552.22,Marketing,USD
+11/29/2025,Brand campaign #0948,Google Ads,1140.06,Marketing,USD
+11/29/2025,Desk accessories #7749,Staples,153.55,G&A,USD
+11/30/2025,Outbound shipping #8583,UPS,103.26,Ops,USD
+11/30/2025,Office rent #4354,Regus,1403.08,G&A,USD
+11/30/2025,User seats #2539,Microsoft,514.05,G&A,USD
+11/30/2025,Office supplies purchase #8334,Staples,85.47,G&A,USD
+12/1/2025,Airport transfer #3638,Marriott,85.74,Sales,USD
+12/1/2025,Electric bill #7397,AT&T,303.02,G&A,USD
+12/1/2025,Client visit travel #0378,Uber,350.93,Sales,USD
+12/1/2025,Printer ink #3992,Amazon,95.21,G&A,USD
+12/1/2025,Printer ink #2939,Walmart,117.28,Ops,USD
+12/1/2025,Office supplies purchase #1491,Amazon,26.03,G&A,USD
+12/2/2025,Phone bill #2403,AT&T,103.52,G&A,USD
+12/2/2025,Rent payment #9912,Regus,2484.54,G&A,USD
+12/3/2025,Coffee #6372,Starbucks,23.49,G&A,USD
+12/3/2025,Phone bill #0754,National Grid,169.29,G&A,USD
+12/3/2025,Outbound shipping #8563,UPS,107.23,Ops,USD
+12/3/2025,Airport transfer #3260,Lyft,66.4,Sales,USD
+12/4/2025,Equipment repair #8466,Home Depot,642.05,Ops,USD
+12/4/2025,Campaign spend #6079,Meta Ads,248.58,Marketing,USD
+12/4/2025,Business travel #3442,Marriott,100.25,Sales,USD
+12/4/2025,Software license renewal #9826,Microsoft,257.31,G&A,USD
+12/5/2025,Client dinner #5342,Starbucks,88.08,G&A,USD
+12/5/2025,Monthly subscription #9913,Microsoft,593.36,G&A,USD
+12/5/2025,Rent payment #3312,Regus,2616.17,G&A,USD
+12/6/2025,Printer ink #1159,Staples,42.24,G&A,USD
+12/6/2025,Client dinner #4876,Starbucks,94.37,G&A,USD
+12/7/2025,Brand campaign #6035,Google Ads,376.41,Marketing,USD
+12/7/2025,Office supplies purchase #1158,Staples,74.44,G&A,USD
+12/7/2025,Brand campaign #4451,Google Ads,514.1,Marketing,USD
+12/8/2025,Internet bill #3744,National Grid,148.42,G&A,USD
+12/8/2025,Utilities payment #7588,AT&T,248.63,G&A,USD
+12/9/2025,Software license renewal #1954,Microsoft,375.73,G&A,USD
+12/10/2025,Delivery charges #5525,UPS,20.14,Ops,USD
+12/10/2025,Cloud services #0428,Netflix,745.16,G&A,USD
+12/10/2025,Equipment repair #8076,Home Depot,138.64,Ops,USD
+12/10/2025,Campaign spend #5887,Meta Ads,1044.54,Marketing,USD
+12/10/2025,Team lunch #9939,Starbucks,99.51,G&A,USD
+12/10/2025,Printer ink #3246,Walmart,51.4,Ops,USD
+12/11/2025,Phone bill #1218,AT&T,261.57,G&A,USD
+12/11/2025,Cloud services #0907,Microsoft,589.09,G&A,USD
+12/11/2025,Lead generation #4564,Meta Ads,1747.35,Marketing,USD
+12/12/2025,Monthly subscription #9423,Netflix,77.75,G&A,USD
+12/12/2025,Coffee #9889,DoorDash,95.81,G&A,USD
+12/13/2025,Lead generation #1067,Google Ads,151.65,Marketing,USD
+12/13/2025,Office rent #2439,WeWork,2078.68,G&A,USD
+12/13/2025,Utilities payment #8409,AT&T,394.82,G&A,USD
+12/13/2025,Printer ink #3843,Walmart,196.9,Ops,USD
+12/13/2025,Airport transfer #8738,Lyft,342.28,Sales,USD
+12/14/2025,Utilities payment #4596,National Grid,72.95,G&A,USD
+12/14/2025,Brand campaign #1568,Google Ads,441.29,Marketing,USD
+12/15/2025,Stationery #3857,Staples,204.59,G&A,USD
+12/15/2025,Ride to client meeting #7347,Marriott,25.12,Sales,USD
+12/15/2025,Refund - Printer ink #3107,Amazon,-60.74,G&A,USD
+12/15/2025,Ad spend #7115,Meta Ads,150.73,Marketing,USD
+12/15/2025,Delivery charges #2871,FedEx,110.97,Ops,USD
+12/15/2025,Airport transfer #2831,Delta Airlines,280.16,Sales,USD
+12/16/2025,Client visit travel #8645,Lyft,92.04,Sales,USD
+12/16/2025,Coworking membership #3313,Regus,2233.7,G&A,USD
+12/17/2025,Office supplies purchase #6524,Walmart,134.24,Ops,USD
+12/17/2025,Business travel #1165,Delta Airlines,443.76,Sales,USD
+12/17/2025,Coffee #5501,DoorDash,47.57,G&A,USD
+12/17/2025,Office repair #9821,Home Depot,420.96,Ops,USD
+12/18/2025,Refund - Electric bill #9299,National Grid,-123.95,G&A,USD
+12/18/2025,Campaign spend #5359,Google Ads,290.66,Marketing,USD
+12/18/2025,Brand campaign #8849,Meta Ads,999.72,Marketing,USD
+12/18/2025,Coworking membership #8544,Regus,1033.47,G&A,USD
+12/18/2025,Courier service #3306,UPS,61.24,Ops,USD
+12/19/2025,Outbound shipping #0653,UPS,171.21,Ops,USD
+12/19/2025,Airport transfer #8842,Uber,39.52,Sales,USD
+12/19/2025,Electric bill #7672,AT&T,137.21,G&A,USD
+12/20/2025,Airport transfer #1653,Lyft,107.37,Sales,USD
+12/20/2025,Client dinner #4468,Starbucks,57.7,G&A,USD
+12/20/2025,Courier service #6503,UPS,13.25,Ops,USD
+12/20/2025,Phone bill #9503,AT&T,195.92,G&A,USD
+12/21/2025,Client visit travel #4440,Delta Airlines,212.73,Sales,USD
+12/21/2025,Refund - Airport transfer #9147,Lyft,-28.06,Sales,USD
+12/21/2025,Coworking membership #8411,WeWork,1594.89,G&A,USD
+12/21/2025,Team lunch #0144,Starbucks,55.48,G&A,USD
+12/22/2025,Ride to client meeting #8475,Marriott,366.53,Sales,USD
+12/22/2025,Ad spend #0893,Meta Ads,1750.62,Marketing,USD
+12/22/2025,Airport transfer #1826,Uber,139.28,Sales,USD
+12/22/2025,Outbound shipping #4812,UPS,148.26,Ops,USD
+12/23/2025,Campaign spend #9604,Google Ads,523.96,Marketing,USD
+12/23/2025,Business travel #7757,Uber,435.49,Sales,USD
+12/23/2025,Lead generation #7821,Meta Ads,71.27,Marketing,USD
+12/23/2025,Cloud services #4077,Netflix,312.4,G&A,USD
+12/23/2025,Brand campaign #0365,Meta Ads,606.51,Marketing,USD
+12/24/2025,Ad spend #5425,Meta Ads,1083.96,Marketing,USD
+12/24/2025,User seats #3104,Netflix,776.51,G&A,USD
+12/24/2025,Client visit travel #3538,Lyft,286.13,Sales,USD
+12/24/2025,Printer ink #0563,Walmart,88.57,Ops,USD
+12/25/2025,Campaign spend #0154,Meta Ads,668.37,Marketing,USD
+12/25/2025,Business travel #1367,Lyft,331.77,Sales,USD
+12/26/2025,User seats #9591,Microsoft,717.97,G&A,USD
+12/26/2025,Desk accessories #7154,Amazon,14.72,G&A,USD
+12/26/2025,Refund - Courier service #4340,UPS,-52.62,Ops,USD
+12/27/2025,Printer ink #5796,Walmart,196.6,Ops,USD
+12/27/2025,Airport transfer #2178,Lyft,241.23,Sales,USD
+12/27/2025,Rent payment #4741,Regus,2698.63,G&A,USD
+12/27/2025,Courier service #7079,UPS,69.23,Ops,USD
+12/27/2025,Internet bill #0351,National Grid,270.21,G&A,USD
+12/27/2025,Software license renewal #3708,Microsoft,572.3,G&A,USD
+12/28/2025,Lead generation #1355,Google Ads,705.57,Marketing,USD
+12/28/2025,Ad spend #7339,Google Ads,346.61,Marketing,USD
+12/28/2025,Business travel #9393,Delta Airlines,252.34,Sales,USD
+12/28/2025,Lead generation #1926,Google Ads,1467.7,Marketing,USD
+12/28/2025,Refund - Client dinner #2798,Starbucks,-11.47,G&A,USD
+12/28/2025,Courier service #5713,UPS,147.42,Ops,USD
+12/28/2025,Workspace lease #4740,WeWork,2238.87,G&A,USD
+12/28/2025,Workspace lease #6041,WeWork,2202.28,G&A,USD
+12/29/2025,Refund - Packaging and shipping #8560,FedEx,-5.23,Ops,USD
+12/29/2025,Client dinner #4137,Starbucks,9.3,G&A,USD
+12/29/2025,Lead generation #1848,Google Ads,1565.61,Marketing,USD
+12/29/2025,Client visit travel #8475,Lyft,59.86,Sales,USD
+12/29/2025,Cloud services #8022,Netflix,104.16,G&A,USD
+12/29/2025,Printer ink #0435,Staples,43.15,G&A,USD
+12/29/2025,Client dinner #2962,Starbucks,53,G&A,USD
+12/29/2025,Business travel #4254,Marriott,151.74,Sales,USD
+12/29/2025,Refund - Business travel #0990,Delta Airlines,-274.57,Sales,USD
+12/30/2025,Office rent #1236,WeWork,1708.71,G&A,USD
+12/30/2025,Ad spend #6956,Google Ads,716.56,Marketing,USD
+12/30/2025,Client dinner #9313,DoorDash,68.2,G&A,USD
+12/31/2025,Printer ink #3964,Walmart,34.99,Ops,USD
+12/31/2025,Airport transfer #6426,Delta Airlines,375.5,Sales,USD
+12/31/2025,Coworking membership #7522,Regus,2147.67,G&A,USD
+1/1/2026,Maintenance #4462,Home Depot,83.19,Ops,USD
+1/1/2026,Ride to client meeting #7964,Delta Airlines,268.89,Sales,USD
+1/1/2026,Packaging and shipping #0202,FedEx,119.79,Ops,USD
+1/2/2026,Refund - Client visit travel #4148,Uber,-21.17,Sales,USD
+1/2/2026,Refund - Coffee #9205,Starbucks,-36.01,G&A,USD
+1/2/2026,Ride to client meeting #9668,Uber,424.54,Sales,USD
+1/2/2026,Team lunch #4190,DoorDash,22.94,G&A,USD
+1/2/2026,Monthly subscription #7854,Netflix,133.02,G&A,USD
+1/2/2026,Business travel #3400,Marriott,424.1,Sales,USD
+1/3/2026,Refund - Facility maintenance #3209,Home Depot,-320.68,Ops,USD
+1/3/2026,Software license renewal #3309,Microsoft,448.4,G&A,USD
+1/3/2026,Desk accessories #4530,Walmart,17.11,Ops,USD
+1/4/2026,Business travel #3315,Delta Airlines,113.53,Sales,USD
+1/4/2026,Utilities payment #6145,National Grid,298.52,G&A,USD
+1/4/2026,Office supplies purchase #9426,Walmart,170.55,Ops,USD
+1/4/2026,Software license renewal #7287,Microsoft,605.48,G&A,USD
+1/5/2026,Client visit travel #5588,Delta Airlines,427.05,Sales,USD
+1/5/2026,Ride to client meeting #0286,Delta Airlines,350.5,Sales,USD
+1/5/2026,Office supplies purchase #4985,Walmart,10.67,Ops,USD
+1/6/2026,Team lunch #7591,DoorDash,78.88,G&A,USD
+1/6/2026,Equipment repair #1999,Home Depot,352.97,Ops,USD
+1/6/2026,Ride to client meeting #6871,Uber,341.63,Sales,USD
+1/6/2026,Outbound shipping #6207,UPS,50.88,Ops,USD
+1/6/2026,Workspace lease #2780,WeWork,2817.81,G&A,USD
+1/7/2026,Airport transfer #1230,Uber,32.74,Sales,USD
+1/7/2026,Ride to client meeting #5713,Delta Airlines,278.8,Sales,USD
+1/8/2026,User seats #8246,Netflix,385.56,G&A,USD
+1/8/2026,Phone bill #0393,National Grid,223.55,G&A,USD
+1/8/2026,Coffee #7149,DoorDash,104.44,G&A,USD
+1/8/2026,Office repair #2304,Home Depot,512.42,Ops,USD
+1/8/2026,Ride to client meeting #4195,Uber,170.19,Sales,USD
+1/8/2026,Office repair #8910,Home Depot,249.04,Ops,USD
+1/8/2026,Client visit travel #0999,Uber,136.77,Sales,USD
+1/9/2026,Refund - Lead generation #9439,Meta Ads,-144.67,Marketing,USD
+1/9/2026,Phone bill #2203,AT&T,377.89,G&A,USD
+1/9/2026,Ride to client meeting #2534,Marriott,199.54,Sales,USD
+1/9/2026,Delivery charges #3600,UPS,173.32,Ops,USD
+1/9/2026,Refund - Electric bill #9888,AT&T,-96.3,G&A,USD
+1/10/2026,Client dinner #4025,Starbucks,85.92,G&A,USD
+1/10/2026,Printer ink #3752,Amazon,141.83,G&A,USD
+1/10/2026,Desk accessories #6437,Amazon,99.93,G&A,USD
+1/10/2026,Courier service #9759,FedEx,127.71,Ops,USD
+1/12/2026,Software license renewal #1024,Netflix,231.65,G&A,USD
+1/12/2026,Delivery charges #0145,UPS,145.31,Ops,USD
+1/12/2026,Stationery #7357,Staples,175.19,G&A,USD
+1/12/2026,Airport transfer #1798,Uber,230.07,Sales,USD
+1/12/2026,Delivery charges #0130,FedEx,152.84,Ops,USD
+1/13/2026,Phone bill #4300,AT&T,159.21,G&A,USD
+1/13/2026,Rent payment #7002,WeWork,1380.48,G&A,USD
+1/13/2026,Refund - Business travel #1864,Uber,-43.64,Sales,USD
+1/14/2026,Desk accessories #4340,Staples,82.29,G&A,USD
+1/14/2026,Outbound shipping #0945,UPS,163,Ops,USD
+1/14/2026,Business travel #6610,Uber,444.19,Sales,USD
+1/14/2026,Client visit travel #7434,Lyft,428.51,Sales,USD
+1/14/2026,Delivery charges #2283,FedEx,74.41,Ops,USD
+1/14/2026,Business travel #7628,Marriott,404.55,Sales,USD
+1/15/2026,Courier service #9247,UPS,61.49,Ops,USD
+1/15/2026,Office rent #1210,Regus,2397.81,G&A,USD
+1/15/2026,Office supplies purchase #4490,Amazon,111.91,G&A,USD
+1/15/2026,Ad spend #7466,Meta Ads,66.09,Marketing,USD
+1/15/2026,Stationery #6874,Walmart,167.94,Ops,USD
+1/15/2026,Team lunch #4866,DoorDash,85.61,G&A,USD
+1/15/2026,Office supplies purchase #7214,Amazon,24.63,G&A,USD
+1/16/2026,Airport transfer #0665,Lyft,192.89,Sales,USD
+1/16/2026,Workspace lease #6524,Regus,2008.17,G&A,USD
+1/16/2026,Phone bill #2076,National Grid,330.74,G&A,USD
+1/16/2026,Office repair #9505,Home Depot,426.27,Ops,USD
+1/17/2026,Utilities payment #3981,AT&T,218.98,G&A,USD
+1/17/2026,Coffee #4564,DoorDash,53.1,G&A,USD
+1/17/2026,Client visit travel #4649,Uber,227.91,Sales,USD
+1/17/2026,Workspace lease #5283,WeWork,2363.73,G&A,USD
+1/17/2026,Cloud services #6875,Netflix,693.22,G&A,USD
+1/18/2026,Refund - Desk accessories #4724,Staples,-6.84,G&A,USD
+1/18/2026,Workspace lease #0179,WeWork,2280.99,G&A,USD
+1/19/2026,Packaging and shipping #9344,UPS,74.52,Ops,USD
+1/19/2026,Client visit travel #5965,Marriott,48.49,Sales,USD
+1/19/2026,Workspace lease #0783,Regus,2730.07,G&A,USD
+1/20/2026,Brand campaign #5626,Meta Ads,242.59,Marketing,USD
+1/20/2026,Business travel #1809,Lyft,366.24,Sales,USD
+1/20/2026,Client visit travel #6149,Uber,404.8,Sales,USD
+1/20/2026,Printer ink #2685,Staples,141.12,G&A,USD
+1/21/2026,Refund - Coworking membership #7131,Regus,-944.35,G&A,USD
+1/22/2026,Business travel #5269,Uber,281.84,Sales,USD
+1/23/2026,Campaign spend #8284,Meta Ads,625.16,Marketing,USD
+1/23/2026,Campaign spend #5028,Meta Ads,187.3,Marketing,USD
+1/23/2026,User seats #9898,Microsoft,454.3,G&A,USD
+1/24/2026,Airport transfer #7396,Marriott,295.65,Sales,USD
+1/24/2026,Office rent #0285,WeWork,2762.88,G&A,USD
+1/24/2026,Cloud services #9068,Microsoft,406.24,G&A,USD
+1/24/2026,Internet bill #8819,National Grid,381.52,G&A,USD
+1/25/2026,Campaign spend #7627,Google Ads,295.15,Marketing,USD
+1/25/2026,Outbound shipping #6492,UPS,46.2,Ops,USD
+1/26/2026,Rent payment #2948,WeWork,1761.8,G&A,USD
+1/26/2026,Client visit travel #1985,Lyft,176.83,Sales,USD
+1/26/2026,Refund - Packaging and shipping #8661,UPS,-11.26,Ops,USD
+1/26/2026,Printer ink #4680,Walmart,186.65,Ops,USD
+1/26/2026,Snacks #1603,Starbucks,5.64,G&A,USD
+1/26/2026,Electric bill #6011,National Grid,46.76,G&A,USD
+1/26/2026,Business travel #8009,Delta Airlines,153.9,Sales,USD
+1/27/2026,Phone bill #9898,AT&T,232.28,G&A,USD
+1/27/2026,Campaign spend #9295,Google Ads,1346.35,Marketing,USD
+1/27/2026,Lead generation #8773,Google Ads,934.19,Marketing,USD
+1/27/2026,Outbound shipping #0985,UPS,12.36,Ops,USD
+1/28/2026,Coffee #7820,Starbucks,105.9,G&A,USD
+1/28/2026,Refund - Coworking membership #6911,Regus,-1421.08,G&A,USD
+1/28/2026,Lead generation #7398,Google Ads,737.92,Marketing,USD
+1/29/2026,Rent payment #6640,WeWork,2383.11,G&A,USD
+1/29/2026,Refund - Outbound shipping #8958,FedEx,-40.11,Ops,USD
+1/29/2026,Ride to client meeting #8001,Lyft,292.28,Sales,USD
+1/29/2026,Office supplies purchase #8194,Staples,120.26,G&A,USD
+1/29/2026,Campaign spend #3425,Google Ads,1179.58,Marketing,USD
+1/30/2026,Software license renewal #6303,Microsoft,794.51,G&A,USD
+1/30/2026,Packaging and shipping #0381,FedEx,115.94,Ops,USD
+1/30/2026,Equipment repair #0189,Home Depot,339.46,Ops,USD
+1/30/2026,Outbound shipping #7620,UPS,81.54,Ops,USD
+1/30/2026,Snacks #2393,DoorDash,39.6,G&A,USD
+1/30/2026,Internet bill #0912,AT&T,386.11,G&A,USD
+1/30/2026,Desk accessories #5284,Amazon,136.55,G&A,USD
+1/30/2026,Campaign spend #7587,Google Ads,664.1,Marketing,USD
+1/31/2026,Airport transfer #6357,Uber,312.86,Sales,USD
+1/31/2026,Desk accessories #6808,Staples,217.04,G&A,USD
+1/31/2026,Software license renewal #2529,Microsoft,267.2,G&A,USD
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,FPnA_ClosePack.xlsm,,,
